@@ -1,6 +1,6 @@
 {
   "name": "@codenik/payload-razorpay",
-  "version": "3.85.1",
+  "version": "1.0.0",
   "description": "Razorpay adapter for Payload Ecommerce",
   "type": "module",
   "main": "./dist/index.js",
