@@ -10,6 +10,14 @@
     "README.md",
     "LICENSE"
   ],
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codenikin/payload-razorpay.git"
+  },
+  "homepage": "https://github.com/codenikin/payload-razorpay#readme",
+  "bugs": {
+    "url": "https://github.com/codenikin/payload-razorpay/issues"
+  },
    "keywords": [
     "payloadcms",
     "payload",
