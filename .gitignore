@@ -1,0 +1,63 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+coverage/
+
+# Turbo
+.turbo/
+
+# Next.js
+.next/
+out/
+
+# Payload
+.payload/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# TypeScript
+*.tsbuildinfo
+
+# npm
+.npmrc
+
+# pnpm
+.pnpm-store/
+
+# Yarn
+.yarn/
+.yarn-cache/
+
+# Temporary files
+tmp/
+temp/
+
+# Test output
+playwright-report/
+test-results/
+
+# Cache
+.cache/
