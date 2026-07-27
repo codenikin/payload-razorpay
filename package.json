@@ -1,6 +1,6 @@
 {
   "name": "@codenik/payload-razorpay",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Razorpay adapter for Payload Ecommerce",
   "type": "module",
   "main": "./dist/index.js",
@@ -10,7 +10,7 @@
     "README.md",
     "LICENSE"
   ],
-   "repository": {
+  "repository": {
     "type": "git",
     "url": "git+https://github.com/codenikin/payload-razorpay.git"
   },
@@ -18,7 +18,7 @@
   "bugs": {
     "url": "https://github.com/codenikin/payload-razorpay/issues"
   },
-   "keywords": [
+  "keywords": [
     "payloadcms",
     "payload",
     "razorpay",
