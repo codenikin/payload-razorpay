@@ -36,7 +36,8 @@
     "react": "^19.0.0"
   },
   "dependencies": {
-    "razorpay": "^2.9.6"
+    "razorpay": "^2.9.6",
+    "@codenik/payload-razorpay": "file:C:/payload-razorpay"
   },
   "devDependencies": {
     "@types/node": "^24",

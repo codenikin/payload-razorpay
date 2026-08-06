@@ -8,6 +8,9 @@ importers:
 
   .:
     dependencies:
+      '@codenik/payload-razorpay':
+        specifier: file:C:/payload-razorpay
+        version: file:(@payloadcms/plugin-ecommerce@3.86.0(@types/react@19.2.17)(monaco-editor@0.56.0)(next@16.2.12(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(payload@3.86.0(graphql@16.14.2)(typescript@5.9.3))(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(typescript@5.9.3))(payload@3.86.0(graphql@16.14.2)(typescript@5.9.3))(react@19.2.8)
       '@payloadcms/plugin-ecommerce':
         specifier: ^3.85.1
         version: 3.86.0(@types/react@19.2.17)(monaco-editor@0.56.0)(next@16.2.12(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(payload@3.86.0(graphql@16.14.2)(typescript@5.9.3))(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(typescript@5.9.3)
@@ -87,6 +90,13 @@ packages:
 
   '@borewit/text-codec@0.2.2':
     resolution: {integrity: sha512-DDaRehssg1aNrH4+2hnj1B7vnUGEjU6OIlyRdkMd0aUdIUvKXrJfXsy8LVtXAy7DRvYVluWbMspsRhz2lcW0mQ==}
+
+  '@codenik/payload-razorpay@file:':
+    resolution: {directory: '', type: directory}
+    peerDependencies:
+      '@payloadcms/plugin-ecommerce': ^3.85.1
+      payload: ^3.85.1
+      react: ^19.0.0
 
   '@date-fns/tz@1.2.0':
     resolution: {integrity: sha512-LBrd7MiJZ9McsOgxqWX7AaxrDjcFVjWH/tIKJd7pnR7McaslGYOP1QmmiBXdJH/H/yLCT+rcQ7FaPBUxRGUtrg==}
@@ -1919,6 +1929,16 @@ snapshots:
       '@babel/helper-validator-identifier': 7.29.7
 
   '@borewit/text-codec@0.2.2': {}
+
+  '@codenik/payload-razorpay@file:(@payloadcms/plugin-ecommerce@3.86.0(@types/react@19.2.17)(monaco-editor@0.56.0)(next@16.2.12(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(payload@3.86.0(graphql@16.14.2)(typescript@5.9.3))(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(typescript@5.9.3))(payload@3.86.0(graphql@16.14.2)(typescript@5.9.3))(react@19.2.8)':
+    dependencies:
+      '@payloadcms/plugin-ecommerce': 3.86.0(@types/react@19.2.17)(monaco-editor@0.56.0)(next@16.2.12(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(payload@3.86.0(graphql@16.14.2)(typescript@5.9.3))(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(typescript@5.9.3)
+      payload: 3.86.0(graphql@16.14.2)(typescript@5.9.3)
+      razorpay: 2.9.8
+      react: 19.2.8
+    transitivePeerDependencies:
+      - debug
+      - supports-color
 
   '@date-fns/tz@1.2.0': {}
 

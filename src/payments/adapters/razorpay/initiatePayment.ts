@@ -13,7 +13,6 @@ export const initiatePayment: (props: Props) => NonNullable<PaymentAdapter>['ini
     async ({ data, req, transactionsSlug }) => {
       const payload = req.payload
       const { secretKey, publishableKey } = props || {}
-
       const customerEmail = data.customerEmail
       const currency = data.currency
       const cart = data.cart
@@ -96,7 +95,7 @@ export const initiatePayment: (props: Props) => NonNullable<PaymentAdapter>['ini
         })
 
         const returnData: InitiatePaymentReturnType = {
-          clientSecret: paymentIntent.id || '',
+          paymentIntentID: paymentIntent.id || '',
           message: 'Payment initiated successfully',
           paymentIntentID: paymentIntent.id,
           amount: paymentIntent.amount,
